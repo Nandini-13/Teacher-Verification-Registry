@@ -1,0 +1,15 @@
+[package]
+name = "teacher-verification-registry"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="0x894a63077e389913a933ea6ab45aa0335c256ff57f3a6c52a1b63b1c25c22bc1"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
